@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Background -->
+    <path
+        android:fillColor="#0B1120"
+        android:pathData="M0,0h320v180h-320z" />
+    <!-- Subtle diagonal accent stripe -->
+    <path
+        android:fillColor="#111C33"
+        android:pathData="M180,0l140,0l0,180l-200,0z" />
+    <!-- Top accent bar -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M0,0h320v5h-320z" />
+    <!-- Keyboard outline -->
+    <path
+        android:fillColor="#1E293B"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="3"
+        android:pathData="M48,60h132c6,0 10,4 10,10v52c0,6 -4,10 -10,10H48c-6,0 -10,-4 -10,-10V70c0,-6 4,-10 10,-10z" />
+    <!-- Keycaps row 1 -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M52,74h18v12h-18zM76,74h18v12h-18zM100,74h18v12h-18zM124,74h18v12h-18zM148,74h28v12h-28z" />
+    <!-- Keycaps row 2 -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M52,92h26v12h-26zM84,92h18v12h-18zM108,92h18v12h-18zM132,92h18v12h-18zM156,92h20v12h-20z" />
+    <!-- Spacebar -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M70,110h88v11h-88z" />
+    <!-- Mouse silhouette -->
+    <path
+        android:fillColor="#1E293B"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="3"
+        android:pathData="M236,52h22c14,0 24,10 24,24v32c0,14 -10,24 -24,24h-22c-14,0 -24,-10 -24,-24V76c0,-14 10,-24 24,-24z" />
+    <!-- Mouse wheel -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M244,68h6v18h-6z" />
+    <!-- Mouse divider -->
+    <path
+        android:fillColor="#475569"
+        android:pathData="M214,90h66v2h-66z" />
+</vector>

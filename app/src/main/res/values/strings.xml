@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Master KBM for TV</string>
+    <string name="accessibility_service_label">Master KBM for TV Key &amp; Mouse Interceptor</string>
+    <string name="accessibility_service_description">Intercepts physical USB/Bluetooth keyboard and mouse events system-wide to map Win/Home, Backspace/Esc/Back, Long-Backspace Clear All Apps, Alt-tap Recents, Ctrl+1..9 HDMI switching, and configurable mouse buttons. Respects active text input fields.</string>
+</resources>
